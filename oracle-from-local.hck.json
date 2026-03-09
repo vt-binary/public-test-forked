@@ -196,113 +196,6 @@
       "hackoladeMeta": {
         "validationErrors": {}
       }
-    },
-    {
-      "collectionName": "new_table",
-      "type": "object",
-      "properties": [
-        {
-          "name": "new_column",
-          "hackoladeMeta": {},
-          "isActivated": true,
-          "primaryKey": false,
-          "unique": false,
-          "mode": "varchar2",
-          "length": 20,
-          "subtype": "string",
-          "required": false,
-          "alternateKey": false,
-          "childType": "char",
-          "type": "string",
-          "compositeKey": [
-            "partitionKey",
-            "compositePartitionKey",
-            "compositePrimaryKey",
-            "compositeUniqueKey"
-          ],
-          "partitionKey": false,
-          "compositePartitionKey": false,
-          "compositePrimaryKey": false,
-          "compositeUniqueKey": false,
-          "GUID": "70279abe-465d-4171-95b5-839cfece7fe2",
-          "error": {
-            "name": false,
-            "code": false
-          }
-        },
-        {
-          "name": "new_column1",
-          "hackoladeMeta": {},
-          "isActivated": true,
-          "primaryKey": false,
-          "unique": false,
-          "mode": "varchar2",
-          "length": 20,
-          "subtype": "string",
-          "required": false,
-          "alternateKey": false,
-          "childType": "char",
-          "type": "string",
-          "compositeKey": [
-            "partitionKey",
-            "compositePartitionKey",
-            "compositePrimaryKey",
-            "compositeUniqueKey"
-          ],
-          "partitionKey": false,
-          "compositePartitionKey": false,
-          "compositePrimaryKey": false,
-          "compositeUniqueKey": false,
-          "GUID": "253f0459-94d6-42dd-a22e-9b9498fac653",
-          "error": {
-            "name": false,
-            "code": false
-          }
-        },
-        {
-          "name": "new_column2",
-          "hackoladeMeta": {},
-          "isActivated": true,
-          "primaryKey": false,
-          "unique": false,
-          "mode": "varchar2",
-          "length": 20,
-          "subtype": "string",
-          "required": false,
-          "alternateKey": false,
-          "childType": "char",
-          "type": "string",
-          "compositeKey": [
-            "partitionKey",
-            "compositePartitionKey",
-            "compositePrimaryKey",
-            "compositeUniqueKey"
-          ],
-          "partitionKey": false,
-          "compositePartitionKey": false,
-          "compositePrimaryKey": false,
-          "compositeUniqueKey": false,
-          "GUID": "6e6c0217-7b36-4d4a-94ca-c68f7191b5d7",
-          "error": {
-            "name": false,
-            "code": false
-          }
-        }
-      ],
-      "definitions": {
-        "type": "definitions",
-        "properties": [],
-        "GUID": "4a70dd20-9642-4fd8-80fe-20d620631e81"
-      },
-      "isActivated": true,
-      "additionalProperties": false,
-      "temporary": false,
-      "temporaryType": "global",
-      "sharded": false,
-      "duplicated": false,
-      "immutable": false,
-      "GUID": "e4dad3f9-6c65-4b9b-bd0f-c7ebd8e63dce",
-      "bucketId": "594791b0-d7e0-43bb-a506-3b11bcc546e8"
     }
   ],
   "buckets": [
@@ -344,8 +237,7 @@
       "name": "new_schema",
       "collectionIds": [
         "b433a8ec-efc4-47d9-81f5-16e49f1939b2",
-        "b9fffa4e-586b-4c28-ad82-36a8bec2b11f",
-        "e4dad3f9-6c65-4b9b-bd0f-c7ebd8e63dce"
+        "b9fffa4e-586b-4c28-ad82-36a8bec2b11f"
       ],
       "GUID": "594791b0-d7e0-43bb-a506-3b11bcc546e8",
       "$ref": "#external/definitions/new_schema",
@@ -641,10 +533,6 @@
     "9b01479e-66c1-4939-bf5c-8e1d5105b751": "new_view",
     "d417ed46-e8d5-4706-aecd-4b89652adc01": "fk_new_table1_new_column1_to_new_table2_new_column2",
     "84e94e5f-68af-454a-bf06-410bd4fb87b7": "fk_New_field3_id_to_New_record_New_field3",
-    "e4dad3f9-6c65-4b9b-bd0f-c7ebd8e63dce": "new_table",
-    "70279abe-465d-4171-95b5-839cfece7fe2": "new_column",
-    "253f0459-94d6-42dd-a22e-9b9498fac653": "new_column1",
-    "6e6c0217-7b36-4d4a-94ca-c68f7191b5d7": "new_column2",
     "02f841ff-9ef9-4e97-97f2-556010848c8c": "New_field",
     "b68e3784-8960-41ba-bc3e-8615954ba9bc": "New_field1",
     "39908d23-971b-49b4-b563-d00c51b05264": "new_column"
@@ -2253,7 +2141,7 @@
   "creationTS": "2025-12-29T14:28:00.069Z",
   "GUID": "da42443a-3e69-44d6-b36e-99de7075e1cf",
   "isLineageEnabled": false,
-  "lastModifTS": "2026-03-09T11:43:53.954Z",
+  "lastModifTS": "2026-03-09T13:58:23.232Z",
   "persistenceSchemaVersion": "8",
   "isCreatedByPlugin": true,
   "pluginInformation": {
@@ -2262,7 +2150,7 @@
     "pluginEngineVersion": "1.0.0"
   },
   "applicationInformation": {
-    "version": "8.9.4"
+    "version": "8.9.7"
   },
   "hackoladeMeta": {
     "validationErrors": {}
@@ -2328,14 +2216,6 @@
             "width": 300,
             "height": 100,
             "color": {}
-          },
-          {
-            "GUID": "e4dad3f9-6c65-4b9b-bd0f-c7ebd8e63dce",
-            "x": 2815.7106812447405,
-            "y": 2214.499579478553,
-            "width": 250,
-            "height": 86,
-            "color": {}
           }
         ],
         "erdDefinitions": {
@@ -2351,7 +2231,7 @@
             "GUID": "05a9f13e-8377-4ed2-8fe3-108bcffe8df4"
           },
           {
-            "x": 2751.7106812447405,
+            "x": 2758.0676716936196,
             "y": 1950.7219804854367,
             "GUID": "594791b0-d7e0-43bb-a506-3b11bcc546e8"
           }
